@@ -72,3 +72,7 @@ The dataset isn't included because of its size. Download it from [Kaggle](https:
 ## Author
 
 **[Kyle Tranfaglia](https://github.com/ktranfaglia1)**. Advised by Dr. Kyle Teller, Department of Mathematics, Salisbury University.
+
+## License
+
+[MIT](LICENSE)
